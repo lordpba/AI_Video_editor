@@ -1,0 +1,45 @@
+# AI Video Editor
+
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
+.Python
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+
+# Environment
+.env
+venv/
+env/
+ENV/
+
+# Temporary files
+temp_videos/
+temp_frames/
+*.tmp
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# User data
+settings.json
+history.json
+
+# Video files (optional - uncomment if you don't want to track videos)
+# *.mp4
+# *.MP4
+# *.mov
+# *.MOV
+# *.avi
+# *.AVI
